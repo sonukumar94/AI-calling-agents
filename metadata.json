@@ -1,0 +1,6 @@
+{
+  "name": "AI Calling Agent SaaS Platform",
+  "description": "An enterprise-grade AI Voice Agent SaaS platform for low-latency voice scaling, inbound/outbound automated calling, real-time analytics, and seamless CRM integrations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
